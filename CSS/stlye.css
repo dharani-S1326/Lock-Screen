@@ -1,0 +1,28 @@
+*{
+    font-family:sans-serif;
+    background: linear-gradient(135deg, #464343a6, #c5b6b6);
+
+}
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(255,255,255);
+}
+#Mybox{
+    text-align: center;
+}
+.Time{
+    font-size: 60px;
+    font-weight: bold;
+}
+#Date{
+    margin-top: 20px;
+    font-size:30px;
+    letter-spacing: 2px;
+}
+#ampm{
+    font-size: 30px;
+}
